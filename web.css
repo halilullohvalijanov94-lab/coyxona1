@@ -1,0 +1,614 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    width: 100%;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 1.5rem;
+    background-color: #1f3a5f;
+    position: fixed;
+}
+
+nav h1 {
+    color: #e3a72f;
+    font-size: 1.4rem;
+}
+
+.ul {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.ul a {
+    text-decoration: none;
+    color: #f3f7f6;
+    display: block;
+    padding: .5rem .9rem;
+    border-radius: 6px;
+    white-space: nowrap;
+
+}
+
+.ul a:hover {
+    background: rgba(255, 255, 255, .1);
+    border-bottom: 2px solid #e3a72f;
+}
+
+.header {
+    width: 100%;
+    min-height: 80vh;
+    background-image: url(./seets/lweb.html);
+    /* rasm fayli bo'lishi kerak, .html emas */
+    background-size: cover;
+    background-position: center;
+    padding: 150px;
+}
+
+.header h1 {
+    color: #f3f7f6;
+    font-size: 80px;
+    padding-bottom: 20px;
+}
+
+.header p {
+    color: #dbe7ea;
+    font-size: 19px;
+    padding-bottom: 20px;
+}
+
+.btn1 {
+    padding: 10px;
+    background-color: #e3a72f;
+    border-radius: 8px;
+   
+    border: none;
+}
+
+.btn2 {
+    padding: 10px;
+    background-color: #2a5b78;
+    border-radius: 8px;
+  
+    border: solid 2px white;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+.btn1 a{
+     color: #1a1405;
+  text-decoration: none;
+
+
+}
+.btn2 a{
+  
+  color: #f3f7f6;
+  text-decoration: none;
+}
+
+.p {
+    display: flex;
+    gap: 20px;
+}
+
+.p p {
+    font-size: 10px;
+}
+
+.minu {
+    width: 100%;
+    min-height: 90vh;
+    /* height emas, min-height */
+    padding: 100px 100px 80px;
+    background-color: #f3f7f6;
+}
+
+.minu h1 {
+    color: #14202b;
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+.minu p {
+    color: #4d5d6a;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.minu button {
+    padding: 5px 10px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid gray;
+    margin-bottom: 30px;
+}
+
+.cards {
+    width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 100px;    
+    /* qatorlar orasi 40px, kartalar orasi 100px */
+}
+
+.card {
+    width: 220px;
+    min-height: 250px;
+    /* height emas, min-height */
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background-color: white;
+    border-radius: 20px;
+    font-weight: 300;
+}
+
+.card img {
+    width: 190px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 5px;
+    border-radius: 10px;
+}
+
+.card h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 15px;
+    color: red;
+}
+
+.bizhaqimizda{
+    width: 100%;
+    height: 50vh;
+    padding: 100px;
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+ 
+}
+.main-right{
+    padding-right: 400px;
+}
+
+.bizhaqimizda h1{
+    font-size: 50px;
+    color: #1f3a5f;
+    margin-bottom: 10px;
+    
+}
+.bizhaqimizda p{
+    font-size: 18px;
+    color: #4d5d6a;
+    margin-bottom: 10px;
+    margin-bottom: 20px;
+}
+.a{
+    border-left: 4px solid #e3a72f;
+        padding-left: 10px;
+}
+.a b{
+
+    font-size: 30px;
+    color: #14202b;
+
+}
+.b{
+    border-left: 4px solid #e3a72f;
+        padding-left: 10px;
+}
+.b b{
+
+    font-size: 30px;
+    color: #14202b;
+
+}
+.d{
+    border-left: 4px solid #e3a72f;
+        padding-left: 10px;
+}
+.d b{
+
+    font-size: 30px;
+    color: #14202b;
+
+}
+.mijozlarfikri{
+    width: 100%;
+    height: 500px;
+    padding: 100px;
+    background-color: #dbe7ea;
+}
+.mijozlarfikri h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: #1f3a5f;
+}
+.mijozlarfikri p{
+   
+    margin-bottom: 20px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: gray;
+}
+.m-cards{
+  
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.m-card{
+    width: 250px;
+    height: 200px;
+    border: 1px solid gray;
+    background-color:white;
+    border-radius: 10px;
+    padding: 10px;
+    
+
+}
+.m-card h3{
+    color: yellow;
+}
+.m-card h2{
+    font-size: 15px;
+    color: #666666;
+    margin-bottom: 40px;
+
+}
+
+.galeriya{
+    width: 100%;
+    height: 100vh;
+    padding: 100px;
+}
+.galeriya h1{
+    font-size: 50px;
+    color: #2a5b78;
+    margin-bottom: 40px;
+}
+.galeriya img{
+    border-radius: 10px;
+    background-size: cover;
+
+}
+.aloqa{
+    width: 100%;
+    height: 100vh;
+    background-color: #1f3a5f;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.aloqa-left h1{
+  color: white;
+  font-size: 40px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+.aloqa-left{
+    margin-bottom: 300px;
+}
+.aloqa-left p{
+  color: white;
+  font-size: 15px;
+  margin-bottom: 10px;
+  /* margin-bottom: 30px; */
+
+}
+
+.aloqa-right{
+    width: 600px;
+    height: 600px;
+    background-color: white;
+}
+
+
+.booking {
+  max-width: 560px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1c2b3a;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 16px;
+  color: #1c2b3a;
+  background: #f1f5f3;
+  border: 1px solid #d9e0dd;
+  border-radius: 10px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #8a9490;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #e4a62d;
+  box-shadow: 0 0 0 2px rgba(228, 166, 45, 0.3);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.btn {
+  padding: 15px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1c2b3a;
+  background: #e4a62d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #d09520;
+}
+
+/* Telefonda ustunlar bitta qatorga tushadi */
+@media (max-width: 480px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.foter{
+    width: 100%;
+    height: 90px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.foter p{
+    color: gray;
+}
+.foterli {
+    display: flex;
+    gap: 30px;
+
+}
+.foterli a{
+    color: #d09520;
+    
+}
+
+@media (max-width: 1024px) {
+  nav {
+    justify-content: space-between;
+  }
+
+  .header {
+    padding: 140px 50px 80px;
+  }
+  .header h1 {
+    font-size: 56px;
+  }
+
+  .minu {
+    padding: 100px 40px 60px;
+  }
+  .cards {
+    width: 100%;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .bizhaqimizda {
+    height: auto;
+    padding: 80px 40px;
+    gap: 30px;
+  }
+  .main-right {
+    padding-right: 0;
+  }
+  .bizhaqimizda h1 {
+    font-size: 40px;
+  }
+
+  .mijozlarfikri {
+    height: auto;
+    padding: 80px 40px;
+  }
+  .mijozlarfikri h1,
+  .galeriya h1 {
+    font-size: 40px;
+  }
+  .m-cards {
+    flex-wrap: wrap;
+  }
+  .m-card {
+    height: auto;
+    min-height: 200px;
+  }
+
+  .galeriya {
+    height: auto;
+    padding: 80px 40px;
+  }
+  .galeriya img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .aloqa {
+    height: auto;
+    padding: 60px 30px;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .aloqa-left {
+    margin-bottom: 0;
+  }
+  .aloqa-right {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+  }
+}
+
+
+@media (max-width: 600px) {
+  nav {
+    height: auto;
+    flex-direction: column;
+    padding: 8px 10px;
+    gap: 4px;
+  }
+  nav h1 {
+    font-size: 1.2rem;
+  }
+  .ul {
+    gap: 2px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .ul a {
+    padding: 0.35rem 0.6rem;
+    font-size: 14px;
+  }
+
+  .header {
+    padding: 150px 20px 50px;
+  }
+  .header h1 {
+    font-size: 36px;
+  }
+  .header p {
+    font-size: 16px;
+  }
+  .btn2 {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .minu {
+    padding: 140px 20px 50px;
+  }
+  .minu h1 {
+    font-size: 30px;
+  }
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+  .card img {
+    width: 100%;
+  }
+
+  .bizhaqimizda {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 50px 20px;
+  }
+  .bizhaqimizda h1 {
+    font-size: 32px;
+  }
+  .p {
+    flex-wrap: wrap;
+  }
+
+  .mijozlarfikri {
+    padding: 50px 20px;
+  }
+  .mijozlarfikri h1,
+  .galeriya h1 {
+    font-size: 30px;
+  }
+  .m-cards {
+    flex-direction: column;
+  }
+  .m-card {
+    width: 100%;
+  }
+
+  .galeriya {
+    padding: 50px 20px;
+  }
+
+  .aloqa {
+    padding: 40px 15px;
+  }
+  .aloqa-left h1 {
+    font-size: 30px;
+  }
+  .booking {
+    padding: 18px;
+    max-width: 100%;
+  }
+
+  .foter {
+    height: auto;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    text-align: center;
+  }
+  .foterli {
+    gap: 15px;
+  }
+}
